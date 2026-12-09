@@ -1,0 +1,4 @@
+interface:
+  display_name: "SOIL雙定位"
+  short_description: "用 SOIL 雙定位流程分析教材、文本、教案與教學脈絡，以表格呈現核心概念定位、教學脈絡定位與結構遷移。"
+  default_prompt: "使用 $soil-dual-positioning-analysis 進行 SOIL 雙定位分析：先呈現核心概念定位表與核心概念遷移表，經確認後再呈現教學脈絡定位表。"
